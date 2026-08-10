@@ -10,7 +10,7 @@
 #
 # Copyright (C) 2023-2026 Advanced Micro Devices, Inc. All rights reserved.<BR>
 # Copyright (c) 2024, Ampere Computing LLC. All rights reserved.<BR>
-# Copyright (c) 2024, NVIDIA CORPORATION & AFFILIATES. All rights reserved.
+# Copyright (c) 2024-2026, NVIDIA CORPORATION & AFFILIATES. All rights reserved.
 # SPDX-License-Identifier: BSD-2-Clause-Patent
 #
 ##
@@ -128,3 +128,6 @@
   ## When this PCD is set to TRUE, IpmiSmbiosTransferDxe only sends SMBIOS table to
   #  BMC when SMBIOS table is changed.
   gManageabilityPkgTokenSpaceGuid.PcdSendSmbiosOnChanged|TRUE|BOOLEAN|0x20000004
+  ## This is the timeout value in seconds, default set to 0 to disable the OS Watchdog Timer.
+  # @Prompt IPMI OS Watchdog Timer timeout value in seconds.
+  gManageabilityPkgTokenSpaceGuid.PcdOsWdtTimeoutValue|0|UINT32|0x20000005

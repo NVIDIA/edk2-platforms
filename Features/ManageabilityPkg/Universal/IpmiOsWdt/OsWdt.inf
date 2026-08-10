@@ -2,6 +2,7 @@
 # IPMI OS watch dog timer driver.
 #
 # Copyright (c) 2018 - 2019, Intel Corporation. All rights reserved.<BR>
+# Copyright (c) 2023-2026, NVIDIA CORPORATION & AFFILIATES. All rights reserved.
 #
 # SPDX-License-Identifier: BSD-2-Clause-Patent
 #
@@ -29,6 +30,10 @@
   UefiBootServicesTableLib
   UefiDriverEntryPoint
   UefiLib
+  PcdLib
+
+[Pcd]
+  gManageabilityPkgTokenSpaceGuid.PcdOsWdtTimeoutValue
 
 [Depex]
   TRUE
